@@ -34,7 +34,7 @@ const Page = async ({ params }: Props) => {
             {community.name}
           </h1>
 
-          <p className='text-gray-600 text-base leading-relaxed mb-6'>
+          <p className='text-gray-700 text-base leading-relaxed mb-6'>
             {community.description}
           </p>
 
