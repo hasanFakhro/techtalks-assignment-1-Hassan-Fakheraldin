@@ -1,6 +1,5 @@
 import DeveloperCard from '@/components/developer-card'
 import { developers } from '@/data/developers'
-import React from 'react'
 
 const Page = () => {
   return (
